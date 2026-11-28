@@ -12,7 +12,7 @@ android {
         versionName '1.0'
 
         // يُمرَّر من GitHub Actions عبر -PSITE_URL، مع قيمة افتراضية مؤقتة
-        def siteUrl = project.findProperty('SITE_URL') ?: 'https://ahmadalzan92.github.io/safety-exam-platform/'
+        def siteUrl = project.findProperty('SITE_URL') ?: 'https://AlzanStudy.github.io/safety-exam-platform/'
         buildConfigField 'String', 'SITE_URL', '"' + siteUrl + '"'
     }
 

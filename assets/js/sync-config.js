@@ -6,7 +6,7 @@
    والخادم لا يرى إلا بيانات مشفّرة وبصمة auth لا تُخزَّن صريحة.
    ============================================================ */
 window.APP_SYNC = {
-  enabled: false,
-  api: '',              // يُضبط بعد نشر الـ Worker، مثال: https://safety-exam-sync.xxx.workers.dev
+  enabled: true,
+  api: 'https://safety-exam-sync.ahmadalzanahmad6.workers.dev',
   appName: 'امتحان مشرف السلامة المهنية'
 };

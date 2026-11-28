@@ -55,7 +55,7 @@ powershell -ExecutionPolicy Bypass -File serve.ps1
 - لكل مستخدم حساب برمز دخول (PIN). بياناته تُشفَّر في المتصفح قبل الإرسال، والخادم لا يرى إلا نصاً مشفّراً.
 - الخادم يخزّن فقط بصمة (`SHA-256`) لرمز الدخول؛ الرمز نفسه لا يُرسل ولا يُخزّن.
 - عند فتح الحساب نفسه من أي جهاز (ويب أو تطبيق أندرويد) تُسحب النتائج وبنك الأخطاء تلقائياً.
-- الإعدادات في `assets/js/sync-config.js`؛ المزامنة معطّلة (`enabled: false`) حتى يُنشر الـ Worker ويُضبط `api`.
+- الإعدادات في `assets/js/sync-config.js`؛ المزامنة مُفعّلة وتشير إلى `https://safety-exam-sync.ahmadalzanahmad6.workers.dev`.
 
 ملف الـ Worker في `deploy/worker.js` يحتاج ربط KV باسم `SYNC`.
 
@@ -63,9 +63,10 @@ powershell -ExecutionPolicy Bypass -File serve.ps1
 
 ## 🌐 النشر
 
-1. انشر محتويات هذا المجلد عبر GitHub Pages أو Cloudflare Pages.
-2. أنشئ Cloudflare KV واربطه بالـ Worker باسم `SYNC`، ثم انشر `deploy/worker.js`.
-3. ضع رابط الـ Worker في `APP_SYNC.api` واجعل `APP_SYNC.enabled = true`، ثم أعد النشر.
+1. المستودع: `https://github.com/AlzanStudy/safety-exam-platform` (عام).
+2. رابط المنصة: `https://AlzanStudy.github.io/safety-exam-platform/`.
+3. رابط خادم المزامنة: `https://safety-exam-sync.ahmadalzanahmad6.workers.dev/health`.
+4. KV namespace باسم `safety-exam-sync` مربوط بالـ Worker باسم `SYNC`.
 
 ---
 
